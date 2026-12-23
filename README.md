@@ -108,6 +108,8 @@ dist/0.1.0/manifest.json
 
 新二进制递增版本并保留旧版本目录，使下游可以按 SHA-256 固定产物。不通过 Rust 源码、软连接或运行时下载方式引入依赖。
 
+`0.1.0` 的预编译产物可从 [Releases](https://github.com/windstear/sec2-rust/releases/tag/v0.1.0) 下载，也可用 `npm run build` 从源码生成。
+
 ## 安全说明
 
 协议客户端负责密码学流程，不负责设备身份生命周期。测试向量中的用户名、PoP、salt、verifier 和 Wi-Fi 数据均为开发数据，不能用于量产。生产系统应使用一机一密、受控凭证生成和安全日志策略。
